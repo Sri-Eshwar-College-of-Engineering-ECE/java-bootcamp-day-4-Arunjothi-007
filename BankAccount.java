@@ -1,0 +1,23 @@
+
+public class BankAccount {
+	 long accountNumber;
+	    double balance;
+	    static String bankName = "State Bank";
+	    BankAccount(long accountNumber, double balance) {
+	        this.accountNumber = accountNumber;
+	        this.balance = balance;
+	    }
+	    void display() {
+	        System.out.println("Bank Name: " + bankName);
+	        System.out.println("Account Number: " + accountNumber);
+	        System.out.println("Balance: " + balance);
+	        System.out.println();
+	    }
+	    public static void main(String[] args) {
+	        BankAccount a1 = new BankAccount(1001, 10000);
+	        BankAccount a2 = new BankAccount(1002, 23000);
+
+	        a1.display();
+	        a2.display();
+	    }
+}
